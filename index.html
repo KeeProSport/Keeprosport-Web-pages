@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEE Pro SportS | Onboarding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app" id="app">
+        <!-- Shared left panel (screens 1-6) -->
+         <aside class="sidebar">
+            <div class="brand">
+                <img src="images/logo.png" alt="KEE Pro SportS Logo" class="brand-img">
+                <span class="fallback">KEE PRO<br>SPORTS</span>
+            </div>
+            <h2 class="hero">Your next move <span>starts here.</span></h2>
+            <p class="intro">Join athletes, scouts and coaches building careers on one sports platform.</p>
+
+            <ul class="checks" id="generalList">
+                <li>Get discovered by verified scouts</li>
+                <li>Register for events and trials</li>
+                <li>Share your game with the community</li>
+            </ul>
+
+            <div id="secureList" hidden>
+                <h3>Your information is secure</h3>
+                <ul class="checks">
+                    <li>Encrypted and stored safely</li>
+                    <li>Only used to verify your identity</li>
+                    <li>Takes about 3 minutes</li>
+                </ul>
+            </div>
+         </aside>
+
+         <main class="content">
+
+            <!-- 1. Sign up -->
+             <section class="screen active" id="signup">
+                <div class="wrap narrow">
+                    <h1 tabindex="-1">Create your account</h1>
+                    <p class="sub">Welcome to the future of sports.</p>
+                    <nav class="tabs">
+                        <button type="button" class="tab current" data-go="signup">Sign up</button>
+                        <button type="button" class="tab" data-go="login">Login</button>
+                    </nav>
+                    <div class="socials">
+                        <button type="button" class="social" data-provider="Google">
+                             <span class="icon"><img src="images/google.svg" alt=""><b class="fallback">G</b></span>
+                             Continue with Google
+                        </button>
+
+                         <button type="button" class="social" data-provider="Apple">
+                             <span class="icon"><img src="images/apple.svg" alt=""><b class="fallback">A</b></span>
+                              Continue with Apple
+                        </button>
+
+                        <button type="button" class="social" data-provider="Facebook">
+                            <span class="icon"><img src="images/facebook.svg" alt=""><b class="fallback">F</b></span>
+                            Continue with Facebook
+                        </button>
+                    </div>
+                </div>
+             </section>
+
+             <!--2. Login  -->
+             <section class="screen" id="login">
+                <div class="wrap form-width">
+                    <h1 tabindex="-1">Enter log in details</h1>
+                    <p class="sub">Welcome to the future of sports.</p>
+                    <nav class="tabs">
+                        <button type="buttton" class="tab" data-go="signup">Sign up</button>
+                        <button type="button" class="tab current" data-go="login">Login</button>
+                    </nav>
+
+                    <form id="loginForm" novalidate>
+                        <label for="email">Email address</label>
+                        <div class="field">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                            <input type="email" id="email" placeholder="you@example.com" autocomlete="off" required>
+                        </div>
+
+                        <label for="password">Password</label>
+                        <div class="field">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                            <input type="password" id="password" placeholder="Create a password" autocomplete="off" minlength="8" required>
+                            <button type="button" id="eye" aria-label="Show password" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                           </button>
+                        </div>
+
+                        <p class="error" role="alert"></p>
+                        <button type="submit" class="primary pill">Log In</button>
+
+                        <p class="switch">Don't have an account? <button class="link" data-go="signup">Sign Up</button></p>
+
+                        <label class="terms">
+                            <input type="checkbox" id="terms">
+                            <span>By signing up, you agree to our Terms of Service and Privacy Policy.</span>
+                        </label>
+                    </form>
+                </div>
+             </section>
+
+             <!-- 3. Role -->
+              <section class="screen" id="role">
+                <button type="button" class="back" data-go="signup">← Back</button>
+                <div class="wrap wide">
+                    <h1 tabindex="-1">What best describes you?</h1>
+                    <p class="sub">Select a role to get started</p>
+                    <div class="roles">
+                        <button type="button" class="role" aria-pressed="false"><strong>Athlete</strong><small>Showcase your skills and get discovered.</small></button>
+                        <button type="button" class="role" aria-pressed="false"><strong>Scout</strong><small>Find and track emerging talent.</small></button>
+                        <button type="button" class="role" aria-pressed="false"><strong>Coach</strong><small>Train and mentor athletes.</small></button>
+                        <button type="button" class="role" aria-pressed="false"><strong>Academy</strong><small>Grow and manage your sports academy.</small></button>
+                        <button type="button" class="role" aria-pressed="false"><strong>Fan</strong><small>Follow your favorite athletes and clubs.</small></button>
+                        <button type="button" class="role" aria-pressed="false"><strong>Football</strong><small>Manage your club and recruit talent.</small></button>
+                    </div>
+                    <p class="error" role="alert" id="roleError"></p>
+                    <button type="button" class="primary" id="roleNext">Continue</button>
+                </div>
+              </section>
+              
+              <!-- 4. Sport -->
+               <section class="screen" id="sport">
+                <button type="button" class="back" data-go="role">← Back</button>
+                <div class="wrap form-width">
+                    <h1 tabindex="-1">Select your sport(s)</h1>
+                    <p class="sub">Enter your preferred sports</p>
+                    <div class="fields">
+                        <label for="sportInput">Enter Role</label>
+                        <input type="text" id="sportInput" placeholder="e.g. Football, Basketball, Tennis" autocomplete="off" required>
+          </div>
+        <p class="error" role="alert" id="sportError"></p>
+         <button type="button" class="primary" id="sportNext">Continue</button>
+           </div>
+           </section>
+
+           <!-- 5. About -->
+            <section class="screen" id="about">
+                <button type="button" class="back" data-go="sport">← Back</button>
+                <div class="wrap about-width">
+                    <h1 tabindex="-1">Tell us about yourself</h1>
+                    <p class="sub">Help us personalize your experience</p>
+                    <form id="aboutForm" novalidate>
+                        <div class="photo">
+                            <label for="photoInput">
+                                <span class="avatar" id="avatar">
+                                    <span class="camera">
+                                      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+                                    </span>
+                                </span>
+                                <strong>Upload photo</strong>
+                                <small>JPG or PNG, up to 5 MB</small>
+                            </label>
+                            <input type="file" id="photoInput" class="sr-only" accept="image/jpeg,image/png">                   
+                        </div>
+
+                        <div class="fields">
+                            <label>Full name<input type="text" id="fullName" placeholder="Ibiso Hillary" required></label>
+                            <label>Date of birth<input type="text" id="dob" placeholder="DD/MM/YYYY" maxlength="10" inputmode="numeric" autocomplete="bday" pattern="\d{2}/\d{2}/\d{4}" required></label>
+                            <label>Gender
+                                <select id="gender">
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                    <option>Prefer not to say</option>
+                                </select>
+                            </label>
+                            <label>Location<input type="text" id="location" class="center" placeholder="Port Harcourt, Nigeria" required></label>
+                            <p class="error" role="alert"></p>
+                            <button type="submit" class="primary">Continue</button>
+                            <p class="note">Your details are only shared with people you approve.</p>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- 6. Verify -->
+             <section class="screen" id="verify">
+                <button type="button" class="back" data-go="about">← Back</button>
+                <div class="wrap verify-width">
+                    <h1 tabindex="-1">Verify your identity</h1>
+                    <p class="sub">Complete your KYC to unlock all features</p>
+
+                    <div class="step">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16c1-3 5-3 6 0M14 10h5M14 14h5"/></svg>
+                      <div><strong>Upload ID</strong><small>National ID, driver's licence or passport</small></div>
+                      <button type="button" class="link" data-file="idFile">Start</button>
+                      <input type="file" id="idFile" accept="image/*,.pdf" hidden>
+                    </div>
+
+                    <div class="step">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="4"/></svg> 
+                      <div><strong>Take a selfie</strong><small>For identity verification</small></div>
+                      <button type="button" class="link" data-file="selfieFile">Start</button>
+                      <input type="file" id="selfieFile" accept="image/*" capture="user" hidden>
+                    </div>
+
+                    <div class="step">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg>
+                      <div><strong>Fill details</strong><small>Complete additional information</small></div>
+                      <button type="button" class="link" id="detailsStart" aria-expanded="false">Start</button>
+                    </div>
+
+                    <div class="details" id="detailsPanel" hidden>
+                     <label for="address">Residential address (use a sample)</label>
+                     <input type="text" id="address" placeholder="1 Sample Street">
+                    <button type="button" class="link" id="detailsSave">Save details</button>
+                  </div>
+                    
+                    <p class="error" role="alert" id="verifyError"></p>
+                    <button type="button" class="primary" id="submitVerify">Submit for verification</button>
+                    <button type="button" class="link skip" data-go="done">Skip Now</button>
+                </div>
+             </section>
+
+             <!-- 7. Verification success -->
+              <section class="screen" id="success">
+                <div class="wrap celebrate">
+                    <div class="art">
+                        <div class="confetti" aria-hidden="true"></div>
+                        <div class="badge">
+                             <svg viewBox="0 0 100 120" aria-hidden="true">
+                              <path d="M50 3 96 20v38c0 28-20 47-46 59C24 105 4 86 4 58V20Z" fill="#7522d6"/>
+                              <path d="m34 61 12 12 23-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h1 tabindex="-1">Verification Successful</h1>
+                    <p>Your account is now verified. Enjoy the full KEE Sport experience.</p>
+                    <ul class="chips">
+                        <li>Post and share</li>
+                        <li>Get discovered by scouts</li>
+                        <li>Register for events</li>
+                    </ul>
+                    <button type="button" class="primary" data-go="done">Start exploring</button>
+                </div>
+              </section>
+
+              <!-- 8. All set -->
+               <section class="screen" id="done">
+                <div class="wrap celebrate">
+                    <div class="art">
+                        <div class="confetti" aria-hidden="true"></div>
+                        <svg class="trophy" viewBox="0 0 190 240" aria-hidden="true">
+                           <path d="M40 30H14v18c0 22 14 40 38 48M150 30h26v18c0 22-14 40-38 48" fill="none" stroke="#efa81c" stroke-width="10"/>
+                           <path d="M35 8h120v65c0 36-27 65-60 65S35 109 35 73Z" fill="#f8c23c"/>
+                           <path d="M53 22v48c0 24 15 41 36 49" fill="none" stroke="#ffe7a6" stroke-width="7" stroke-linecap="round"/>
+                           <path d="m95 32 7 15 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2Z" fill="#fff8e5"/>
+                           <path d="M83 137h24v32H83z" fill="#efa81c"/>
+                           <rect x="50" y="167" width="90" height="18" rx="6" fill="#fbd160"/>
+                           <rect x="3" y="185" width="184" height="54" rx="12" fill="#6c3be8"/>
+                           <text x="95" y="223" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">1</text>
+                        </svg>
+                    </div>
+                            <h1 tabindex="-1">You're all set!</h1>
+                            <p>Welcome to KEE Sport. Let's explore, connect and grow together.</p>
+                            <button type="button" class="primary" id="feedButton">Go to feed</button>
+                </div>
+               </section>
+         </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
